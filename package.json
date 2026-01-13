@@ -1,0 +1,22 @@
+{
+  "name": "roam-breadcrumbs",
+  "version": "0.1.0",
+  "description": "Navigation breadcrumbs for Roam Research",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "npx roamjs-scripts build",
+    "dev": "npx roamjs-scripts dev"
+  },
+  "keywords": [
+    "roam",
+    "roam-research",
+    "roam-extension",
+    "breadcrumbs",
+    "navigation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "roamjs-scripts": "^0.11.0"
+  }
+}

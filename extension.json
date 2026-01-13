@@ -1,0 +1,10 @@
+{
+  "name": "roam-breadcrumbs",
+  "short_description": "Navigation breadcrumbs showing your recently visited pages and blocks",
+  "author": "Your Name",
+  "tags": ["navigation", "UI", "productivity"],
+  "source_url": "https://github.com/yourusername/roam-breadcrumbs",
+  "source_repo": "https://github.com/yourusername/roam-breadcrumbs",
+  "source_commit": "main",
+  "stripe_account": ""
+}
