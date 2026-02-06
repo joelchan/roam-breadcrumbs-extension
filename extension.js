@@ -109,8 +109,12 @@ async function handleNavigation() {
 
 // ============ NAVIGATION ============
 
-function navigateTo(uid, type) {
-  if (type === "page") {
+function navigateTo(uid, type, openInSidebar = false) {
+  if (openInSidebar) {
+    window.roamAlphaAPI.ui.rightSidebar.addWindow({
+      window: { type: type === "page" ? "outline" : "block", "block-uid": uid },
+    });
+  } else if (type === "page") {
     window.roamAlphaAPI.ui.mainWindow.openPage({ page: { uid } });
   } else {
     window.roamAlphaAPI.ui.mainWindow.openBlock({ block: { uid } });
@@ -135,7 +139,7 @@ function createBreadcrumbElement(item, isCurrent) {
     el.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
-      navigateTo(item.uid, item.type);
+      navigateTo(item.uid, item.type, e.shiftKey);
     });
   }
   
